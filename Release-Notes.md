@@ -1,5 +1,11 @@
 This page contains the full release history for Merchant Plus from initial release to present.
 
+# Version 10.0.7.2-beta
+
+* Added options to select which columns are shown
+* Added merchant columns: Index, ID, Type, and Subtype
+* Fixed errors when trying to look up items before they are cached
+
 # Version 10.0.7.1-beta
 
 * Fixed various sources of taint on the Merchant Frame, which should prevent Action Blocked errors
