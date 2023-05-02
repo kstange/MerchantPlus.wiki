@@ -1,5 +1,10 @@
 This page contains the full release history for Merchant Plus from initial release to present.
 
+# Version 10.1.0.0
+
+* Initial stable release
+* Updated for Retail 10.1.0
+
 # Version 10.0.7.3-beta
 
 * Changed Item and Price columns to always be required
