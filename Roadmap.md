@@ -10,7 +10,7 @@ This is a list of features in roughly the order they are intended to be implemen
   * Item status (BoP, etc)
   * Item characteristics (profession, skill, armor type, item level)
   * Item collection status (known, pet dup limit, appearance)
-* Options to choose which columns are shown
+* Options to choose the width, style, and order of columns
 
 # Filtering
 
@@ -23,6 +23,10 @@ This is a list of features in roughly the order they are intended to be implemen
 
 * Search by item name
 * Search in other fields
+
+# Other
+
+* Skin compatibility with ElvUI (possibly could get it supported using AddonSkins)
 
 # Long Term
 
