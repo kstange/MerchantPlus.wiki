@@ -1,16 +1,30 @@
 This is a list of features in roughly the order they are intended to be implemented, categorized by type.  It is not confirmed that all of them are possible and priority may be changed.
 
+# Up Next
+
+* Options to choose the width, style (font, size), and order of columns
+  * Ordering needs a UI, I have one in mind but I have to write it myself
+* Option to emulate coloring behavior of regular merchant UI for item usability
+  * This requires some adjustments to the Item cell type and a way to direct options into the cell display
+  * Also on the table is coloring the row, not just the Item cell which would involve updates to ItemListLine
+* Option to include the quantity and supply indicators in the item column
+  * This requires some adjustments to the Item cell type and a way to direct options into the cell display
+
 # Data
 
 * Additional columns for item data
-  * Item lock reason (rating, rep, class)
-  * Item lock reason watermark (specific amount or limit)
   * Item quality (epic, etc)
+    * Should be trivial, needs a custom sort function
+  * Item lock reason (rating, rep, class)
+    * Should be possible to gather from tooltip data for most reasons
+  * Item lock reason watermark (specific amount or limit)
+    * Requires string parsing, might be difficult to provide localization compatibility
   * Item type (armor, pattern, pet, mount, cosmetic, reagent)
-  * Item status (BoP, etc)
+    * This is pretty redundant with Type and Subtype, but Blizzard's classifications don't cover everything
+  * Item bind status (BoP, etc)
+    * Should be possible to gather from bind metadata or tooltip data for most cases
   * Item characteristics (profession, skill, armor type, item level)
-  * Item collection status (known, pet dup limit, appearance)
-* Options to choose the width, style, and order of columns
+    * This is possibly a bunch of different columns that need more thought, some require tooltip data or other parsing
 
 # Filtering
 
