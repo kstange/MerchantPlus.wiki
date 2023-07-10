@@ -1,6 +1,6 @@
 This is a list of features in roughly the order they are intended to be implemented, categorized by type.  It is not confirmed that all of them are possible and priority may be changed.
 
-# Up Next
+# On Deck
 
 * Options to choose the width, style (font, size), and order of columns
   * Ordering needs a UI and I have one in mind, but I have to write it myself
