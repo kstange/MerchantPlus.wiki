@@ -6,7 +6,7 @@ This is a list of features in roughly the order they are intended to be implemen
   * Ordering needs a UI and I have one in mind, but I have to write it myself
 * Option to emulate coloring behavior of regular merchant UI for item usability
   * This requires some adjustments to the `Item` cell type and a way to direct options into the cell display
-  * Also on the table is coloring the row, not just the Item cell which would involve updates to `ItemListLine`
+  * Also on the table is coloring the row, not just the `Item` which would involve updates to `ItemListLine`
 * Option to include the quantity and supply indicators in the item column
   * This requires some adjustments to the `Item` cell type and a way to direct options into the cell display
 
