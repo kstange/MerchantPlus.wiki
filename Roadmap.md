@@ -5,10 +5,10 @@ This is a list of features in roughly the order they are intended to be implemen
 * Options to choose the width, style (font, size), and order of columns
   * Ordering needs a UI and I have one in mind, but I have to write it myself
 * Option to emulate coloring behavior of regular merchant UI for item usability
-  * This requires some adjustments to the Item cell type and a way to direct options into the cell display
-  * Also on the table is coloring the row, not just the Item cell which would involve updates to ItemListLine
+  * This requires some adjustments to the `Item` cell type and a way to direct options into the cell display
+  * Also on the table is coloring the row, not just the Item cell which would involve updates to `ItemListLine`
 * Option to include the quantity and supply indicators in the item column
-  * This requires some adjustments to the Item cell type and a way to direct options into the cell display
+  * This requires some adjustments to the `Item` cell type and a way to direct options into the cell display
 
 # Data
 
@@ -20,11 +20,12 @@ This is a list of features in roughly the order they are intended to be implemen
   * Item lock reason watermark (specific amount or limit)
     * Requires string parsing, might be difficult to provide localization compatibility
   * Item type (armor, pattern, pet, mount, cosmetic, reagent)
-    * This is pretty redundant with Type and Subtype, but Blizzard's classifications don't cover everything
+    * This is pretty redundant with `Type` and `Subtype`, but Blizzard's classifications don't cover everything
   * Item bind status (BoP, etc)
     * Should be possible to gather from bind metadata or tooltip data for most cases
   * Item characteristics (profession, skill, armor type, item level)
     * This is possibly a bunch of different columns that need more thought, some require tooltip data or other parsing
+* Option to inherit a color indication from a particular column, like `Collectable`
 
 # Filtering
 
@@ -44,4 +45,4 @@ This is a list of features in roughly the order they are intended to be implemen
 
 # Long Term
 
-* Classic support (may depend on Blizzard backporting some functionality)
+* Classic support (will depend on Blizzard backporting some functionality)
