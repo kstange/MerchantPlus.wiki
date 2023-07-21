@@ -40,10 +40,6 @@ This is a list of features in roughly the order they are intended to be implemen
 * Search by item name
 * Search in other fields
 
-# Other
-
-* Skin compatibility with ElvUI (possibly could get it supported using AddonSkins)
-
 # Long Term
 
 * Classic support (will depend on Blizzard backporting some functionality)
