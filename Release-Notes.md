@@ -1,5 +1,9 @@
 This page contains the full release history for Merchant Plus from initial release to present.
 
+# Version 10.1.5.3
+
+* Fixed the Buyback button position after switching from the Buyback tab with the ElvUI skin enabled
+
 # Version 10.1.5.2
 
 * Added support for ElvUI when the Merchant Frame is skinned
