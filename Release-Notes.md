@@ -1,5 +1,10 @@
 This page contains the full release history for Merchant Plus from initial release to present.
 
+# Version 10.1.7.0
+
+* Updated for Retail 10.1.7
+* Added support for the built-in Sell All Junk Items button
+
 # Version 10.1.5.3
 
 * Fixed the Buyback button position after switching from the Buyback tab with the ElvUI skin enabled
