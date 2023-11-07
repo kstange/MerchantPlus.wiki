@@ -1,5 +1,11 @@
 This page contains the full release history for Merchant Plus from initial release to present.
 
+# Version 10.2.0.0
+
+* Updated for Retail 10.2.0
+* Fixed collectable status for toys that are mislabeled as pets (tflo)
+* Fixed collectable status for upgradable armor with multiple appearances
+
 # Version 10.1.7.0
 
 * Updated for Retail 10.1.7
