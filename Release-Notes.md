@@ -1,5 +1,9 @@
 This page contains the full release history for Merchant Plus from initial release to present.
 
+# Version 10.2.0.1
+
+* Updated zhCN (Simplified Chinese) translation (kuaishan)
+
 # Version 10.2.0.0
 
 * Updated for Retail 10.2.0
