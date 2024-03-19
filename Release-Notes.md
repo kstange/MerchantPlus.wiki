@@ -1,5 +1,9 @@
 This page contains the full release history for Merchant Plus from initial release to present.
 
+# Version 10.2.6.0
+
+* Updated TOC for Retail 10.2.6
+
 # Version 10.2.5.0
 
 * Updated TOC for Retail 10.2.5
