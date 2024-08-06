@@ -1,77 +1,91 @@
 This page contains the full release history for Merchant Plus from initial release to present.
 
+# Version 11.0.0.1
+
+- Added an option to set the width of the merchant window
+- Changed equipment that a character can't equip to appear as collectable instead of restricted
+- Fixed detection of collectable toys that are in the Consumable category instead of Miscellaneous
+
+# Version 11.0.0.0
+
+- Updated TOC for Retail 11.0.2 (beta)
+
+# Version 10.2.7.1
+
+- Updated for initial Retail 11.0.0 compatibility
+
 # Version 10.2.7.0
 
-* Updated TOC for Retail 10.2.7
-* Updated for future API deprecations; no functional changes
+- Updated TOC for Retail 10.2.7
+- Updated for future API deprecations; no functional changes
 
 # Version 10.2.6.0
 
-* Updated TOC for Retail 10.2.6
+- Updated TOC for Retail 10.2.6
 
 # Version 10.2.5.0
 
-* Updated TOC for Retail 10.2.5
+- Updated TOC for Retail 10.2.5
 
 # Version 10.2.0.1
 
-* Updated zhCN (Simplified Chinese) translation (kuaishan)
+- Updated zhCN (Simplified Chinese) translation (kuaishan)
 
 # Version 10.2.0.0
 
-* Updated for Retail 10.2.0
-* Fixed collectable status for toys that are mislabeled as pets (tflo)
-* Fixed collectable status for upgradable armor with multiple appearances
+- Updated for Retail 10.2.0
+- Fixed collectable status for toys that are mislabeled as pets (tflo)
+- Fixed collectable status for upgradable armor with multiple appearances
 
 # Version 10.1.7.0
 
-* Updated for Retail 10.1.7
-* Added support for the built-in Sell All Junk Items button
+- Updated for Retail 10.1.7
+- Added support for the built-in Sell All Junk Items button
 
 # Version 10.1.5.3
 
-* Fixed the Buyback button position after switching from the Buyback tab with the ElvUI skin enabled
+- Fixed the Buyback button position after switching from the Buyback tab with the ElvUI skin enabled
 
 # Version 10.1.5.2
 
-* Added support for ElvUI when the Merchant Frame is skinned
-* Updated zhTW (Traditional Chinese) translation (BNS333)
+- Added support for ElvUI when the Merchant Frame is skinned
+- Updated zhTW (Traditional Chinese) translation (BNS333)
 
 # Version 10.1.5.1
 
-* Added zhCN (Simplified Chinese) translation (ekrid1107)
-* Added zhTW (Traditional Chinese) translation (ekrid1107)
+- Added zhCN (Simplified Chinese) translation (ekrid1107)
+- Added zhTW (Traditional Chinese) translation (ekrid1107)
 
 # Version 10.1.5.0
 
-* Updated for Retail 10.1.5
-* Added merchant column: Collectable - shows whether an item is known or if it can be collected
-  * Supports Gear, Cosmetics, Ensembles, Pets, Mounts, Toys, Heirlooms, Recipes, Drakewatcher Manuscripts (Dragonriding)
-  * Please report anything that isn't handled properly; merchant and item data have evolved over many expansions
-* Fixed loading issues caused by a library that was missing unless another addon provided it
-* Fixed inverted sort arrow in column headings (#3)
-* Fixed a layout issue related to the built-in Sell All Junk Items button coming in 10.1.7
+- Updated for Retail 10.1.5
+- Added merchant column: Collectable - shows whether an item is known or if it can be collected
+  - Supports Gear, Cosmetics, Ensembles, Pets, Mounts, Toys, Heirlooms, Recipes, Drakewatcher Manuscripts (Dragonriding)
+  - Please report anything that isn't handled properly; merchant and item data have evolved over many expansions
+- Fixed loading issues caused by a library that was missing unless another addon provided it
+- Fixed inverted sort arrow in column headings (#3)
+- Fixed a layout issue related to the built-in Sell All Junk Items button coming in 10.1.7
 
 # Version 10.1.0.0
 
-* Initial stable release
-* Updated for Retail 10.1.0
+- Initial stable release
+- Updated for Retail 10.1.0
 
 # Version 10.0.7.3-beta
 
-* Changed Item and Price columns to always be required
-* Fixed an error caused by changing columns before a merchant has been opened
+- Changed Item and Price columns to always be required
+- Fixed an error caused by changing columns before a merchant has been opened
 
 # Version 10.0.7.2-beta
 
-* Added options to select which columns are shown
-* Added merchant columns: Index, ID, Type, and Subtype
-* Fixed errors when trying to look up items before they are cached
+- Added options to select which columns are shown
+- Added merchant columns: Index, ID, Type, and Subtype
+- Fixed errors when trying to look up items before they are cached
 
 # Version 10.0.7.1-beta
 
-* Fixed various sources of taint on the Merchant Frame, which should prevent Action Blocked errors
+- Fixed various sources of taint on the Merchant Frame, which should prevent Action Blocked errors
 
 # Version 10.0.7.0-beta
 
-* Initial Release
+- Initial Release
