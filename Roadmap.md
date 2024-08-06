@@ -4,7 +4,6 @@ This is a list of features in roughly the order they are intended to be implemen
 
 * Options to choose the width, style (font, size), and order of columns
   * Ordering needs a UI and I have one in mind, but I have to write it myself
-  * Also on the table is an option for the width of the window
 * Option to emulate coloring behavior of regular merchant UI for item usability
   * This requires some adjustments to the `Item` cell type and a way to direct options into the cell display
   * Also on the table is coloring the row, not just the `Item` which would involve updates to `ItemListLine`
