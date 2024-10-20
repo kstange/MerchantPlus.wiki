@@ -7,6 +7,7 @@ This is a list of features in roughly the order they are intended to be implemen
 * Option to emulate coloring behavior of regular merchant UI for item usability
   * This requires some adjustments to the `Item` cell type and a way to direct options into the cell display
   * Also on the table is coloring the row, not just the `Item` which would involve updates to `ItemListLine`
+  * User requested coloring to indicate whether items are known, such as elvui windtools or [Already Known?](https://www.curseforge.com/wow/addons/alreadyknown)
 * Option to include the quantity and supply indicators in the `Item` column
   * This requires some adjustments to the `Item` cell type and a way to direct options into the cell display
 
