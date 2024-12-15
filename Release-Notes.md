@@ -1,5 +1,14 @@
 This page contains the full release history for Merchant Plus from initial release to present.
 
+# Version 11.0.7.0
+
+- Updated TOC for Retail 11.0.7
+- Added Expansion merchant column that shows which expansion items are associated with
+- Added an option to show the stack size after the name of each item
+- Added a new section for Column Options to make room for options that are coming soon
+- Added some invalid pets from the Anniversary event to the filter list
+- Fixed a logic error when sorting that could sort in reverse incorrectly
+
 # Version 11.0.5.1
 
 - Fixed handling of temporary mounts like Magic Broom that can't be collected
