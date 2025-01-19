@@ -1,5 +1,10 @@
 This page contains the full release history for Merchant Plus from initial release to present.
 
+# Version 11.1.0.0
+
+- Updated TOC for Retail 11.1.0 (PTR)
+- Fixed an error that sometimes occurs upon opening the first merchant per session
+
 # Version 11.0.7.0
 
 - Updated TOC for Retail 11.0.7
