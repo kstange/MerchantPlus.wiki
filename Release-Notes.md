@@ -1,5 +1,10 @@
 This page contains the full release history for Merchant Plus from initial release to present.
 
+# Version 11.1.5.0
+
+- Updated TOC for Retail 11.1.5
+- Fixed a rare error caused by merchants selling things like currencies that have no item ID
+
 # Version 11.1.0.2
 
 - Added a missing translatable word reported by ZamestoTV
