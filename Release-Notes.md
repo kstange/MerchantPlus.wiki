@@ -4,6 +4,10 @@ This page contains the full release history for Merchant Plus from initial relea
 
 - Updated TOC for Retail 11.2.5
 
+# Version 11.2.0.1
+
+- Updated zhTW (Traditional Chinese) translation from Pili
+
 # Version 11.2.0.0
 
 - Updated TOC for Retail 11.2.0
