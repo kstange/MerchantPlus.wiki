@@ -1,9 +1,12 @@
 This page contains the full release history for Merchant Plus from initial release to present.
 
+# Version 12.0.0.1
+
+- Updated TOC for Retail 12.0.1 (beta)
+
 # Version 12.0.0.0
 
 - Fixed display of items with crafting qualities
-- Updated TOC for Retail 12.0.1 (beta)
 
 # Version 11.2.7.0
 
