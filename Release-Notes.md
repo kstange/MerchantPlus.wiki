@@ -1,5 +1,10 @@
 This page contains the full release history for Merchant Plus from initial release to present.
 
+# Version 12.0.1.1
+
+- Fixed unavailable profession recipes showing as restricted if they craft an item that requires a known profession to use
+- Fixed an error caused by broken decor items -- these items will not show as collectable because they can't be looked up in the catalog
+
 # Version 12.0.1.0
 
 - Refactored item type detection for collected status since Blizzard frequently puts items in the wrong categories
