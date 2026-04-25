@@ -1,5 +1,19 @@
 This page contains the full release history for Merchant Plus from initial release to present.
 
+# Version 12.0.5.2
+
+- Fixed an error that could occur when reloading the UI due to background item loading
+
+# Version 12.0.5.1
+
+- Fixed an error that could occur on merchants containing currency items when the Collectable column is shown
+- Fixed missing quality colors for currency items
+- Fixed profession recipes showing as unavailable when they are known
+
+# Version 12.0.5.0
+
+- Updated TOC for Retail 12.0.5
+
 # Version 12.0.1.1
 
 - Fixed unavailable profession recipes showing as restricted if they craft an item that requires a known profession to use
