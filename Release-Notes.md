@@ -1,5 +1,11 @@
 This page contains the full release history for Merchant Plus from initial release to present.
 
+# Version 12.0.7.0
+
+- Updated TOC for Retail 12.0.7
+- Added frFR (French) translation from Tulsow
+- Updated zhCN (Simplified Chinese) translation from 7peanuts
+
 # Version 12.0.5.2
 
 - Fixed an error that could occur when reloading the UI due to background item loading
