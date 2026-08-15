@@ -1,4 +1,4 @@
-This page lists currently known issues with Merchant Plus.
+This is a list of known issues for Merchant Plus including notes for any workarounds or prospects for getting a fix.
 
 ## General Known Issues and Limitations
 
