@@ -18,7 +18,7 @@ This is a list of features in roughly the order they are intended to be implemen
     * Should be trivial, needs a custom sort function
   * Item lock reason (rating, rep, class)
     * Should be possible to gather from tooltip data for most reasons
-  * Item lock reason watermark (specific amount or limit)
+  * Item lock required level (specific amount or limit)
     * Requires string parsing, might be difficult to provide localization compatibility
   * Item type (armor, pattern, pet, mount, cosmetic, reagent)
     * This is pretty redundant with `Type` and `Subtype`, but Blizzard's classifications don't cover everything
@@ -42,4 +42,7 @@ This is a list of features in roughly the order they are intended to be implemen
 
 # Long Term
 
-* Classic support (will depend on Blizzard backporting some functionality)
+* Classic support
+  * This mostly depends on an implementation of `tablebuilder` in classic clients, and it does exist now in some variants
+  * Window style variations need to be handled because the window background art is different in classic
+  * Certain properties of items don't exist in classic, so columns like collectable will have to be limited or removed
