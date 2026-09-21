@@ -6,7 +6,7 @@ This page contains the full release history for Merchant Plus from initial relea
 
 # Version 12.1.0.1
 
-- Added TOC for Forever 1.60.1 (beta)
+- Updated TOC for Forever 1.60.1 (beta)
 
 # Version 12.1.0.0
 
