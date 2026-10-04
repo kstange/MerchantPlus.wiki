@@ -2,7 +2,7 @@ This page contains the full release history for Merchant Plus from initial relea
 
 # Version 12.1.5.0
 
-- Fixed an issue causing all items to show as collectable or restricted on Forever
+- Fixed an issue causing all regular items to show as collectable or restricted on Forever
 
 # Version 12.1.0.2
 
