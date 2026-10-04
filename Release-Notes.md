@@ -1,5 +1,9 @@
 This page contains the full release history for Merchant Plus from initial release to present.
 
+# Version 12.1.5.0
+
+- Fixed an issue causing all items to show as collectable or restricted on Forever
+
 # Version 12.1.0.2
 
 - Updated TOC for Retail 12.1.5 (PTR)
