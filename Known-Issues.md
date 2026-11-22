@@ -3,6 +3,7 @@ This is a list of known issues for Merchant Plus including notes for any workaro
 ## General Known Issues and Limitations
 
 - When two alternate currencies boxes are shown, rather than one gold and one alternate currency box, the leftmost currencies appear on the left end of the window, instead of inside the box.
+- When playing in Gamepad mode in Forever, there is no way to focus the merchant item list, the tab bar does not function correctly, and UI errors occur when moving the cursor to certain positions and upon closing the window. Gamepad mode is still considered a beta feature so it may not be possible to support it for some time.
 
 ## Known Addon Conflicts
 
