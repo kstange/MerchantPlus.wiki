@@ -8,4 +8,4 @@ This is a list of known issues for Merchant Plus including notes for any workaro
 ## Known Addon Conflicts
 
 - When Plumber is installed with the Merchant Price feature enabled, the gold box will appear instead of the box showing alternate currencies. Switching back and forth between the Merchant and Merchant Plus tabs will update the window to show the intended Plumber currency box.
-- TSM now places a tab on top of the Merchant Plus tab since a recent update. A new tab implementation is planned to address this and hopefully improve compatibility with Forever Gamepad mode at the same time.
+- TSM now places a tab on top of the Merchant Plus tab since a recent update, but it is still functional on the edges of the tab. A new tab implementation is planned to address this and hopefully improve compatibility with Forever Gamepad mode at the same time.
